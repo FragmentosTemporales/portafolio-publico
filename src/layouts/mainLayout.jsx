@@ -2,7 +2,7 @@ import { useState } from 'react';
 import {
   Box,
 } from '@mui/material';
-import MainNavbar from '../components/Navbar.jsx';
+import MainNavbar from '../components/navbar.jsx';
 import { Footer } from '../components/footer.jsx';
 import palette from '../theme/palette.jsx';
 
